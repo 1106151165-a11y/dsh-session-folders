@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-session-folders
+      name: 'dsh-session-folders'
+      config: {}
